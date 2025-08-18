@@ -23,6 +23,3 @@ It takes **two operands** and **one operator (+, -, *, /)** as inputs and perfor
 - **HTML** – structure  
 - **CSS** – styling  
 - **JavaScript** – logic & interactivity  
-
----
-⚡ A beginner-friendly project to practice **JavaScript functions, operators, and DOM manipulation**!
